@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "description": "Tray and CLI QR code generator for clipboard text, files, and Wi-Fi",
     "homepage": "https://github.com/Phil27-gotchu/clip_qr",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Phil27-gotchu/clip_qr/releases/download/v1.2.1/ClipQR-Portable-1.2.1-x64.zip",
-            "hash": "58c1806fffda7de8dd7e1991dceec2161c6dd2b05a1304abcefb61ee5e31f629"
+            "url": "https://github.com/Phil27-gotchu/clip_qr/releases/download/v1.2.2/ClipQR-Portable-1.2.2-x64.zip",
+            "hash": "7b90817dfdca9cfb7d12ad1963c0121e79f9afbcc67817e3b8b0cb2ad93221aa"
         }
     },
     "bin": "ClipQR.exe",
